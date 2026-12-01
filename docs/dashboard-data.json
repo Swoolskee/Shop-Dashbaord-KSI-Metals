@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-01",
   "businessDateLabel": "TUESDAY, DECEMBER 1",
-  "generatedAt": "2026-12-01T13:47:27Z",
+  "generatedAt": "2026-12-01T14:46:06Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -51,23 +51,23 @@
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 0,
+      "current": 300,
       "goal": 354,
       "canProduce": 801,
-      "remaining": 354,
-      "completedJobs": 0,
-      "goalJobs": 28,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "remaining": 54,
+      "completedJobs": 1,
+      "goalJobs": 29,
+      "topOperator": "Isaiah Evans",
+      "topOperatorQuantity": 300
     }
   ],
   "summary": {
-    "current": 0,
+    "current": 300,
     "goal": 1046.4162999999999,
     "canProduce": 3299.7430000000004,
-    "remaining": 1046.4162999999999,
-    "completedJobs": 0,
-    "goalJobs": 72,
+    "remaining": 746.4163,
+    "completedJobs": 1,
+    "goalJobs": 73,
     "createdOrders": 0
   }
 }
