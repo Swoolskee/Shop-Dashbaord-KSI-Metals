@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-01",
   "businessDateLabel": "TUESDAY, DECEMBER 1",
-  "generatedAt": "2026-12-01T15:42:06Z",
+  "generatedAt": "2026-12-01T16:42:52Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -11,7 +11,7 @@
       "unit": "LF",
       "current": 134.333,
       "goal": 142.4163,
-      "canProduce": 1537.7430000000002,
+      "canProduce": 1926.0763,
       "remaining": 8.083300000000008,
       "completedJobs": 1,
       "goalJobs": 2,
@@ -39,7 +39,7 @@
       "unit": "PCS",
       "current": 12,
       "goal": 544,
-      "canProduce": 1015,
+      "canProduce": 1229,
       "remaining": 532,
       "completedJobs": 3,
       "goalJobs": 38,
@@ -51,23 +51,23 @@
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 300,
+      "current": 338,
       "goal": 354,
-      "canProduce": 829,
-      "remaining": 54,
-      "completedJobs": 1,
-      "goalJobs": 29,
+      "canProduce": 1043,
+      "remaining": 16,
+      "completedJobs": 9,
+      "goalJobs": 37,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 300
+      "topOperatorQuantity": 338
     }
   ],
   "summary": {
-    "current": 446.33299999999997,
+    "current": 484.33299999999997,
     "goal": 1046.4162999999999,
-    "canProduce": 3427.7430000000004,
-    "remaining": 600.0833,
-    "completedJobs": 5,
-    "goalJobs": 70,
-    "createdOrders": 4
+    "canProduce": 4244.0763,
+    "remaining": 562.0833,
+    "completedJobs": 13,
+    "goalJobs": 78,
+    "createdOrders": 8
   }
 }
