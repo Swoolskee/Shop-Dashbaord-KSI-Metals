@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-02",
   "businessDateLabel": "WEDNESDAY, DECEMBER 2",
-  "generatedAt": "2026-12-02T11:58:46Z",
+  "generatedAt": "2026-12-02T13:43:31Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,7 +9,7 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 0.0,
+      "current": 0,
       "goal": 50.3334,
       "canProduce": 3281.743000000001,
       "remaining": 50.3334,
@@ -23,24 +23,24 @@
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 0.0,
-      "goal": 6.0,
+      "current": 46,
+      "goal": 6,
       "canProduce": 4461.0833,
-      "remaining": 6.0,
-      "completedJobs": 0,
-      "goalJobs": 1,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "remaining": 0,
+      "completedJobs": 2,
+      "goalJobs": 2,
+      "topOperator": "Lee Rosenberg",
+      "topOperatorQuantity": 46
     },
     {
       "id": "bend",
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 0.0,
-      "goal": 528.0,
-      "canProduce": 1404.0,
-      "remaining": 528.0,
+      "current": 0,
+      "goal": 528,
+      "canProduce": 1404,
+      "remaining": 528,
       "completedJobs": 0,
       "goalJobs": 35,
       "topOperator": "-",
@@ -51,10 +51,10 @@
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 0.0,
-      "goal": 354.0,
-      "canProduce": 876.0,
-      "remaining": 354.0,
+      "current": 0,
+      "goal": 354,
+      "canProduce": 876,
+      "remaining": 354,
       "completedJobs": 0,
       "goalJobs": 28,
       "topOperator": "-",
@@ -62,12 +62,12 @@
     }
   ],
   "summary": {
-    "current": 0.0,
+    "current": 46,
     "goal": 938.3334,
     "canProduce": 10022.8263,
-    "remaining": 938.3334,
-    "completedJobs": 0,
-    "goalJobs": 66,
-    "createdOrders": 0
+    "remaining": 932.3334,
+    "completedJobs": 2,
+    "goalJobs": 67,
+    "createdOrders": 1
   }
 }
