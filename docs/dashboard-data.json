@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-02",
   "businessDateLabel": "WEDNESDAY, DECEMBER 2",
-  "generatedAt": "2026-12-02T16:43:23Z",
+  "generatedAt": "2026-12-02T17:43:10Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 182,
+      "current": 806.5,
       "goal": 50.3334,
-      "canProduce": 6231.159699999999,
+      "canProduce": 9182.8264,
       "remaining": 0,
-      "completedJobs": 1,
-      "goalJobs": 3,
+      "completedJobs": 2,
+      "goalJobs": 4,
       "topOperator": "Tim",
-      "topOperatorQuantity": 182
+      "topOperatorQuantity": 806.5
     },
     {
       "id": "snaplock",
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 34,
+      "current": 54,
       "goal": 528,
-      "canProduce": 1567,
-      "remaining": 494,
-      "completedJobs": 15,
-      "goalJobs": 50,
+      "canProduce": 1693,
+      "remaining": 474,
+      "completedJobs": 21,
+      "goalJobs": 56,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 34
+      "topOperatorQuantity": 54
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 41,
+      "current": 270,
       "goal": 354,
-      "canProduce": 1040,
-      "remaining": 313,
-      "completedJobs": 13,
-      "goalJobs": 41,
+      "canProduce": 1166,
+      "remaining": 84,
+      "completedJobs": 21,
+      "goalJobs": 49,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 41
+      "topOperatorQuantity": 270
     }
   ],
   "summary": {
-    "current": 303,
+    "current": 1176.5,
     "goal": 938.3334,
-    "canProduce": 13299.242999999999,
-    "remaining": 807,
-    "completedJobs": 31,
-    "goalJobs": 96,
-    "createdOrders": 11
+    "canProduce": 16502.9097,
+    "remaining": 558,
+    "completedJobs": 46,
+    "goalJobs": 111,
+    "createdOrders": 13
   }
 }
