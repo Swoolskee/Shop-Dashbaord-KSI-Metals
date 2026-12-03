@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-03",
   "businessDateLabel": "THURSDAY, DECEMBER 3",
-  "generatedAt": "2026-12-03T16:04:39Z",
+  "generatedAt": "2026-12-03T16:45:50Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,24 +9,24 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 138.0,
+      "current": 138,
       "goal": 1482.1667,
       "canProduce": 7020.576399999999,
       "remaining": 1344.1667,
       "completedJobs": 1,
       "goalJobs": 7,
       "topOperator": "John Wrasse",
-      "topOperatorQuantity": 138.0
+      "topOperatorQuantity": 138
     },
     {
       "id": "snaplock",
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 0.0,
-      "goal": 0.0,
+      "current": 0,
+      "goal": 0,
       "canProduce": 8622.5833,
-      "remaining": 0.0,
+      "remaining": 0,
       "completedJobs": 0,
       "goalJobs": 0,
       "topOperator": "-",
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 13.0,
-      "goal": 567.0,
-      "canProduce": 1735.0,
-      "remaining": 554.0,
+      "current": 13,
+      "goal": 567,
+      "canProduce": 1735,
+      "remaining": 554,
       "completedJobs": 5,
       "goalJobs": 47,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 13.0
+      "topOperatorQuantity": 13
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 117.0,
-      "goal": 370.0,
-      "canProduce": 1123.0,
-      "remaining": 253.0,
+      "current": 117,
+      "goal": 370,
+      "canProduce": 1123,
+      "remaining": 253,
       "completedJobs": 15,
       "goalJobs": 49,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 117.0
+      "topOperatorQuantity": 117
     }
   ],
   "summary": {
-    "current": 268.0,
+    "current": 268,
     "goal": 2419.1666999999998,
     "canProduce": 18501.1597,
     "remaining": 2151.1666999999998,
     "completedJobs": 21,
     "goalJobs": 103,
-    "createdOrders": 1
+    "createdOrders": 2
   }
 }
