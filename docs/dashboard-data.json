@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-04",
   "businessDateLabel": "FRIDAY, DECEMBER 4",
-  "generatedAt": "2026-12-04T16:46:14Z",
+  "generatedAt": "2026-12-04T17:42:18Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 76,
+      "current": 1813.5,
       "goal": 958.9163,
-      "canProduce": 3243.8262999999997,
-      "remaining": 882.9163,
-      "completedJobs": 1,
-      "goalJobs": 5,
+      "canProduce": 3373.1596,
+      "remaining": 0,
+      "completedJobs": 2,
+      "goalJobs": 6,
       "topOperator": "Hayes",
-      "topOperatorQuantity": 76
+      "topOperatorQuantity": 1813.5
     },
     {
       "id": "snaplock",
@@ -39,7 +39,7 @@
       "unit": "PCS",
       "current": 50,
       "goal": 1109,
-      "canProduce": 1599,
+      "canProduce": 1691,
       "remaining": 1059,
       "completedJobs": 9,
       "goalJobs": 53,
@@ -53,7 +53,7 @@
       "unit": "PCS",
       "current": 14,
       "goal": 544,
-      "canProduce": 929,
+      "canProduce": 1021,
       "remaining": 530,
       "completedJobs": 6,
       "goalJobs": 34,
@@ -62,12 +62,12 @@
     }
   ],
   "summary": {
-    "current": 140,
+    "current": 1877.5,
     "goal": 7026.9996,
-    "canProduce": 14394.409599999999,
-    "remaining": 6886.9996,
-    "completedJobs": 16,
-    "goalJobs": 93,
-    "createdOrders": 2
+    "canProduce": 14707.742900000001,
+    "remaining": 6004.0833,
+    "completedJobs": 17,
+    "goalJobs": 94,
+    "createdOrders": 3
   }
 }
