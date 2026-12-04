@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-04",
   "businessDateLabel": "FRIDAY, DECEMBER 4",
-  "generatedAt": "2026-12-04T14:46:16Z",
+  "generatedAt": "2026-12-04T15:44:34Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 47,
+      "current": 50,
       "goal": 1109,
       "canProduce": 1599,
-      "remaining": 1062,
-      "completedJobs": 6,
+      "remaining": 1059,
+      "completedJobs": 9,
       "goalJobs": 53,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 47
+      "topOperatorQuantity": 50
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 1,
+      "current": 14,
       "goal": 544,
       "canProduce": 929,
-      "remaining": 543,
-      "completedJobs": 1,
-      "goalJobs": 31,
+      "remaining": 530,
+      "completedJobs": 6,
+      "goalJobs": 34,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 1
+      "topOperatorQuantity": 14
     }
   ],
   "summary": {
-    "current": 124,
+    "current": 140,
     "goal": 7026.9996,
     "canProduce": 14394.409599999999,
-    "remaining": 6902.9996,
-    "completedJobs": 8,
-    "goalJobs": 90,
+    "remaining": 6886.9996,
+    "completedJobs": 16,
+    "goalJobs": 93,
     "createdOrders": 0
   }
 }
