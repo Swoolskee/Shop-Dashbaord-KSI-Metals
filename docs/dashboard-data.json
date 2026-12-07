@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-07",
   "businessDateLabel": "MONDAY, DECEMBER 7",
-  "generatedAt": "2026-12-07T20:47:23Z",
+  "generatedAt": "2026-12-07T21:43:35Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,12 +9,12 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 517,
+      "current": 910,
       "goal": 81.91,
-      "canProduce": 838.9100000000001,
+      "canProduce": 1530.0767,
       "remaining": 0,
-      "completedJobs": 3,
-      "goalJobs": 11,
+      "completedJobs": 7,
+      "goalJobs": 15,
       "topOperator": "Hayes",
       "topOperatorQuantity": 462
     },
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 127,
+      "current": 152,
       "goal": 685,
-      "canProduce": 1228.46667,
-      "remaining": 558,
-      "completedJobs": 20,
-      "goalJobs": 66,
+      "canProduce": 1259.46667,
+      "remaining": 533,
+      "completedJobs": 24,
+      "goalJobs": 67,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 127
+      "topOperatorQuantity": 152
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 209.46667,
+      "current": 225.46667,
       "goal": 390,
-      "canProduce": 914.46667,
-      "remaining": 180.53333,
-      "completedJobs": 29,
+      "canProduce": 945.46667,
+      "remaining": 164.53333,
+      "completedJobs": 31,
       "goalJobs": 54,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 208.46667
+      "topOperatorQuantity": 224.46667
     }
   ],
   "summary": {
-    "current": 853.46667,
+    "current": 1287.46667,
     "goal": 5571.9933,
-    "canProduce": 13065.92664,
-    "remaining": 5153.61663,
-    "completedJobs": 52,
-    "goalJobs": 132,
-    "createdOrders": 5
+    "canProduce": 13819.09334,
+    "remaining": 5112.61663,
+    "completedJobs": 62,
+    "goalJobs": 137,
+    "createdOrders": 6
   }
 }
