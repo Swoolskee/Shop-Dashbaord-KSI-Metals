@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-08",
   "businessDateLabel": "TUESDAY, DECEMBER 8",
-  "generatedAt": "2026-12-08T21:45:48Z",
+  "generatedAt": "2026-12-08T22:46:19Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 3581.83,
+      "current": 3631.83,
       "goal": 81.91,
-      "canProduce": 4695.91,
+      "canProduce": 4719.91,
       "remaining": 0,
-      "completedJobs": 4,
-      "goalJobs": 11,
+      "completedJobs": 5,
+      "goalJobs": 12,
       "topOperator": "John Wrasse",
-      "topOperatorQuantity": 3581.83
+      "topOperatorQuantity": 3631.83
     },
     {
       "id": "snaplock",
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 265,
+      "current": 292,
       "goal": 574,
-      "canProduce": 1562.46667,
-      "remaining": 309,
-      "completedJobs": 29,
-      "goalJobs": 59,
+      "canProduce": 1567.46667,
+      "remaining": 282,
+      "completedJobs": 31,
+      "goalJobs": 60,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 263
+      "topOperatorQuantity": 290
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 420,
+      "current": 426,
       "goal": 335,
-      "canProduce": 1196,
+      "canProduce": 1201,
       "remaining": 0,
-      "completedJobs": 41,
-      "goalJobs": 63,
+      "completedJobs": 42,
+      "goalJobs": 64,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 420
+      "topOperatorQuantity": 426
     }
   ],
   "summary": {
-    "current": 4266.83,
+    "current": 4349.83,
     "goal": 990.91,
-    "canProduce": 16080.29337,
-    "remaining": 309,
-    "completedJobs": 74,
-    "goalJobs": 133,
-    "createdOrders": 17
+    "canProduce": 16114.29337,
+    "remaining": 282,
+    "completedJobs": 78,
+    "goalJobs": 136,
+    "createdOrders": 18
   }
 }
