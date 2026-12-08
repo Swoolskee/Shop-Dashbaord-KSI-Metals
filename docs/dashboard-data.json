@@ -1,7 +1,7 @@
 {
-  "businessDate": "2026-12-07",
-  "businessDateLabel": "MONDAY, DECEMBER 7",
-  "generatedAt": "2026-12-08T03:09:59Z",
+  "businessDate": "2026-12-08",
+  "businessDateLabel": "TUESDAY, DECEMBER 8",
+  "generatedAt": "2026-12-08T07:59:10Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,65 +9,65 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 1208.1667,
+      "current": 0.0,
       "goal": 81.91,
-      "canProduce": 4980.3267,
-      "remaining": 0,
-      "completedJobs": 8,
-      "goalJobs": 16,
-      "topOperator": "Hayes",
-      "topOperatorQuantity": 760.1667
+      "canProduce": 3772.16,
+      "remaining": 81.91,
+      "completedJobs": 0,
+      "goalJobs": 8,
+      "topOperator": "-",
+      "topOperatorQuantity": 0
     },
     {
       "id": "snaplock",
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 4415.0833,
-      "goal": 4415.0833,
-      "canProduce": 10084.0833,
+      "current": 0.0,
+      "goal": 0.0,
+      "canProduce": 5669.0,
       "remaining": 0.0,
-      "completedJobs": 1,
-      "goalJobs": 1,
-      "topOperator": "Lee Rosenberg",
-      "topOperatorQuantity": 4415.0833
+      "completedJobs": 0,
+      "goalJobs": 0,
+      "topOperator": "-",
+      "topOperatorQuantity": 0
     },
     {
       "id": "bend",
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 187.0,
-      "goal": 685.0,
-      "canProduce": 1478.46667,
-      "remaining": 498.0,
-      "completedJobs": 30,
-      "goalJobs": 72,
-      "topOperator": "Justin A",
-      "topOperatorQuantity": 187.0
+      "current": 0.0,
+      "goal": 574.0,
+      "canProduce": 1291.46667,
+      "remaining": 574.0,
+      "completedJobs": 0,
+      "goalJobs": 42,
+      "topOperator": "-",
+      "topOperatorQuantity": 0
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 225.46667,
-      "goal": 390.0,
-      "canProduce": 1164.46667,
-      "remaining": 164.53333,
-      "completedJobs": 31,
-      "goalJobs": 54,
-      "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 224.46667
+      "current": 0.0,
+      "goal": 335.0,
+      "canProduce": 939.0,
+      "remaining": 335.0,
+      "completedJobs": 0,
+      "goalJobs": 23,
+      "topOperator": "-",
+      "topOperatorQuantity": 0
     }
   ],
   "summary": {
-    "current": 6035.71667,
-    "goal": 5571.9933,
-    "canProduce": 17707.34334,
-    "remaining": 662.53333,
-    "completedJobs": 70,
-    "goalJobs": 143,
-    "createdOrders": 11
+    "current": 0.0,
+    "goal": 990.91,
+    "canProduce": 11671.62667,
+    "remaining": 990.91,
+    "completedJobs": 0,
+    "goalJobs": 73,
+    "createdOrders": 0
   }
 }
