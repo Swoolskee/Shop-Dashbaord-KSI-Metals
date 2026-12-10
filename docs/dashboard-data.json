@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-10",
   "businessDateLabel": "THURSDAY, DECEMBER 10",
-  "generatedAt": "2026-12-10T20:44:56Z",
+  "generatedAt": "2026-12-10T21:47:53Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,12 +9,12 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 60,
+      "current": 79.16669999999999,
       "goal": 245.33,
-      "canProduce": 880.4133300000001,
-      "remaining": 185.33,
-      "completedJobs": 2,
-      "goalJobs": 10,
+      "canProduce": 899.5800300000001,
+      "remaining": 166.16330000000002,
+      "completedJobs": 3,
+      "goalJobs": 11,
       "topOperator": "Isaiah Evans",
       "topOperatorQuantity": 60
     },
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 149,
+      "current": 161,
       "goal": 515,
-      "canProduce": 1038.46667,
-      "remaining": 366,
-      "completedJobs": 15,
-      "goalJobs": 43,
+      "canProduce": 1037,
+      "remaining": 354,
+      "completedJobs": 17,
+      "goalJobs": 44,
       "topOperator": "Tyler",
-      "topOperatorQuantity": 149
+      "topOperatorQuantity": 161
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 123,
+      "current": 145,
       "goal": 333,
       "canProduce": 639,
-      "remaining": 210,
-      "completedJobs": 12,
-      "goalJobs": 32,
+      "remaining": 188,
+      "completedJobs": 14,
+      "goalJobs": 34,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 118
+      "topOperatorQuantity": 140
     }
   ],
   "summary": {
-    "current": 2905.5,
+    "current": 2958.6666999999998,
     "goal": 2554.83,
-    "canProduce": 14504.796699999999,
-    "remaining": 761.33,
-    "completedJobs": 30,
-    "goalJobs": 87,
-    "createdOrders": 11
+    "canProduce": 14522.496729999999,
+    "remaining": 708.1633,
+    "completedJobs": 35,
+    "goalJobs": 91,
+    "createdOrders": 13
   }
 }
