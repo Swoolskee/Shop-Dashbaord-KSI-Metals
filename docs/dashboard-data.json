@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-10",
   "businessDateLabel": "THURSDAY, DECEMBER 10",
-  "generatedAt": "2026-12-10T13:50:11Z",
+  "generatedAt": "2026-12-10T14:47:41Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -39,7 +39,7 @@
       "unit": "PCS",
       "current": 0,
       "goal": 515,
-      "canProduce": 976.46667,
+      "canProduce": 978.46667,
       "remaining": 515,
       "completedJobs": 0,
       "goalJobs": 30,
@@ -53,7 +53,7 @@
       "unit": "PCS",
       "current": 0,
       "goal": 333,
-      "canProduce": 577,
+      "canProduce": 579,
       "remaining": 333,
       "completedJobs": 0,
       "goalJobs": 22,
@@ -64,10 +64,10 @@
   "summary": {
     "current": 0,
     "goal": 2554.83,
-    "canProduce": 10952.04667,
+    "canProduce": 10956.04667,
     "remaining": 2554.83,
     "completedJobs": 0,
     "goalJobs": 61,
-    "createdOrders": 0
+    "createdOrders": 1
   }
 }
