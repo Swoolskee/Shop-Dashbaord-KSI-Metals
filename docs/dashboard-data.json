@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-11",
   "businessDateLabel": "FRIDAY, DECEMBER 11",
-  "generatedAt": "2026-12-11T11:53:20Z",
+  "generatedAt": "2026-12-11T13:44:29Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,13 +9,13 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 0.0,
+      "current": 0,
       "goal": 5.33,
       "canProduce": 556.4133300000001,
       "remaining": 5.33,
       "completedJobs": 0,
       "goalJobs": 7,
-      "topOperator": "-",
+      "topOperator": "—",
       "topOperatorQuantity": 0
     },
     {
@@ -23,13 +23,13 @@
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 0.0,
+      "current": 0,
       "goal": 1461.5,
       "canProduce": 9373.4167,
       "remaining": 1461.5,
       "completedJobs": 0,
       "goalJobs": 1,
-      "topOperator": "-",
+      "topOperator": "—",
       "topOperatorQuantity": 0
     },
     {
@@ -37,13 +37,13 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 0.0,
-      "goal": 537.0,
-      "canProduce": 876.0,
-      "remaining": 537.0,
+      "current": 0,
+      "goal": 537,
+      "canProduce": 876,
+      "remaining": 537,
       "completedJobs": 0,
-      "goalJobs": 34,
-      "topOperator": "-",
+      "goalJobs": 33,
+      "topOperator": "—",
       "topOperatorQuantity": 0
     },
     {
@@ -51,23 +51,23 @@
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 0.0,
-      "goal": 332.0,
-      "canProduce": 485.0,
-      "remaining": 332.0,
-      "completedJobs": 0,
+      "current": 14,
+      "goal": 332,
+      "canProduce": 485,
+      "remaining": 318,
+      "completedJobs": 1,
       "goalJobs": 21,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "topOperator": "Isaiah Evans",
+      "topOperatorQuantity": 14
     }
   ],
   "summary": {
-    "current": 0.0,
+    "current": 14,
     "goal": 2335.83,
     "canProduce": 11290.83003,
-    "remaining": 2335.83,
-    "completedJobs": 0,
-    "goalJobs": 63,
+    "remaining": 2321.83,
+    "completedJobs": 1,
+    "goalJobs": 62,
     "createdOrders": 0
   }
 }
