@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-11",
   "businessDateLabel": "FRIDAY, DECEMBER 11",
-  "generatedAt": "2026-12-11T16:44:20Z",
+  "generatedAt": "2026-12-11T17:45:21Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 32.08333,
+      "current": 277.4166633333,
       "goal": 5.33,
-      "canProduce": 801.7466633333001,
+      "canProduce": 1227.3299633333,
       "remaining": 0,
-      "completedJobs": 1,
+      "completedJobs": 2,
       "goalJobs": 9,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 32.08333
+      "topOperatorQuantity": 277.4166633333
     },
     {
       "id": "snaplock",
@@ -39,7 +39,7 @@
       "unit": "PCS",
       "current": 108,
       "goal": 537,
-      "canProduce": 880,
+      "canProduce": 913,
       "remaining": 429,
       "completedJobs": 28,
       "goalJobs": 55,
@@ -53,7 +53,7 @@
       "unit": "PCS",
       "current": 88,
       "goal": 332,
-      "canProduce": 489,
+      "canProduce": 522,
       "remaining": 244,
       "completedJobs": 22,
       "goalJobs": 42,
@@ -62,11 +62,11 @@
     }
   ],
   "summary": {
-    "current": 228.08333,
+    "current": 473.4166633333,
     "goal": 2335.83,
-    "canProduce": 11544.1633633333,
+    "canProduce": 12035.746663333299,
     "remaining": 2134.5,
-    "completedJobs": 51,
+    "completedJobs": 52,
     "goalJobs": 107,
     "createdOrders": 1
   }
