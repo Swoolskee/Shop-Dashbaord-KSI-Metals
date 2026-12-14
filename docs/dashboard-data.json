@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-14",
   "businessDateLabel": "MONDAY, DECEMBER 14",
-  "generatedAt": "2026-12-14T18:43:12Z",
+  "generatedAt": "2026-12-14T19:44:00Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,42 +9,42 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 707.9166,
+      "current": 975.5833,
       "goal": 5.33,
       "canProduce": 2638.4133,
       "remaining": 0,
-      "completedJobs": 2,
-      "goalJobs": 9,
+      "completedJobs": 5,
+      "goalJobs": 12,
       "topOperator": "Hayes",
-      "topOperatorQuantity": 707.9166
+      "topOperatorQuantity": 975.5833
     },
     {
       "id": "snaplock",
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 872.875,
+      "current": 2334.375,
       "goal": 1507.5,
       "canProduce": 6616.7917,
-      "remaining": 634.625,
-      "completedJobs": 1,
+      "remaining": 0,
+      "completedJobs": 2,
       "goalJobs": 4,
       "topOperator": "Lee Rosenberg",
-      "topOperatorQuantity": 872.875
+      "topOperatorQuantity": 2334.375
     },
     {
       "id": "bend",
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 134,
+      "current": 169,
       "goal": 560,
       "canProduce": 870,
-      "remaining": 426,
-      "completedJobs": 18,
-      "goalJobs": 50,
+      "remaining": 391,
+      "completedJobs": 24,
+      "goalJobs": 56,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 134
+      "topOperatorQuantity": 169
     },
     {
       "id": "pull-shear",
@@ -62,12 +62,12 @@
     }
   ],
   "summary": {
-    "current": 1826.7916,
+    "current": 3590.9583000000002,
     "goal": 2394.83,
     "canProduce": 10680.205,
-    "remaining": 1270.625,
-    "completedJobs": 39,
-    "goalJobs": 106,
+    "remaining": 601,
+    "completedJobs": 49,
+    "goalJobs": 115,
     "createdOrders": 4
   }
 }
