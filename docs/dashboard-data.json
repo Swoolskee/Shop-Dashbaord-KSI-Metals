@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-16",
   "businessDateLabel": "WEDNESDAY, DECEMBER 16",
-  "generatedAt": "2026-12-16T18:43:04Z",
+  "generatedAt": "2026-12-16T19:42:07Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -11,7 +11,7 @@
       "unit": "LF",
       "current": 38,
       "goal": 5.33,
-      "canProduce": 2487.6633,
+      "canProduce": 2667.6633,
       "remaining": 0,
       "completedJobs": 3,
       "goalJobs": 10,
@@ -37,14 +37,14 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 106,
+      "current": 146,
       "goal": 539,
-      "canProduce": 805,
-      "remaining": 433,
-      "completedJobs": 11,
-      "goalJobs": 36,
+      "canProduce": 855,
+      "remaining": 393,
+      "completedJobs": 15,
+      "goalJobs": 40,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 106
+      "topOperatorQuantity": 146
     },
     {
       "id": "pull-shear",
@@ -53,7 +53,7 @@
       "unit": "PCS",
       "current": 171,
       "goal": 368,
-      "canProduce": 561,
+      "canProduce": 611,
       "remaining": 197,
       "completedJobs": 19,
       "goalJobs": 38,
@@ -62,12 +62,12 @@
     }
   ],
   "summary": {
-    "current": 3323.4167,
+    "current": 3363.4167,
     "goal": 4498.7467,
-    "canProduce": 7503.83,
-    "remaining": 1208,
-    "completedJobs": 35,
-    "goalJobs": 87,
-    "createdOrders": 7
+    "canProduce": 7783.83,
+    "remaining": 1168,
+    "completedJobs": 39,
+    "goalJobs": 91,
+    "createdOrders": 9
   }
 }
