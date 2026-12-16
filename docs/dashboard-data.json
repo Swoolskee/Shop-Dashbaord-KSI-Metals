@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-16",
   "businessDateLabel": "WEDNESDAY, DECEMBER 16",
-  "generatedAt": "2026-12-16T21:55:33Z",
+  "generatedAt": "2026-12-16T22:41:20Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 38.0,
+      "current": 38,
       "goal": 5.33,
       "canProduce": 2667.6633,
       "remaining": 0,
       "completedJobs": 3,
       "goalJobs": 10,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 38.0
+      "topOperatorQuantity": 38
     },
     {
       "id": "snaplock",
@@ -26,7 +26,7 @@
       "current": 3008.4167,
       "goal": 3586.4167,
       "canProduce": 3650.1667,
-      "remaining": 578.0,
+      "remaining": 578,
       "completedJobs": 2,
       "goalJobs": 3,
       "topOperator": "Lee Rosenberg",
@@ -37,35 +37,35 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 189.0,
-      "goal": 539.0,
-      "canProduce": 862.0,
-      "remaining": 350.0,
+      "current": 189,
+      "goal": 539,
+      "canProduce": 922,
+      "remaining": 350,
       "completedJobs": 20,
       "goalJobs": 46,
       "topOperator": "Justin A",
-      "topOperatorQuantity": 189.0
+      "topOperatorQuantity": 189
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 203.0,
-      "goal": 368.0,
-      "canProduce": 618.0,
-      "remaining": 165.0,
+      "current": 203,
+      "goal": 368,
+      "canProduce": 678,
+      "remaining": 165,
       "completedJobs": 24,
       "goalJobs": 43,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 203.0
+      "topOperatorQuantity": 203
     }
   ],
   "summary": {
     "current": 3438.4167,
-    "goal": 4498.746700000001,
-    "canProduce": 7797.83,
-    "remaining": 1093.0,
+    "goal": 4498.7467,
+    "canProduce": 7917.83,
+    "remaining": 1093,
     "completedJobs": 49,
     "goalJobs": 102,
     "createdOrders": 11
