@@ -1,7 +1,7 @@
 {
-  "businessDate": "2026-12-21",
-  "businessDateLabel": "MONDAY, DECEMBER 21",
-  "generatedAt": "2026-12-22T03:38:50Z",
+  "businessDate": "2026-12-22",
+  "businessDateLabel": "TUESDAY, DECEMBER 22",
+  "generatedAt": "2026-12-22T20:00:42Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 1153.4167,
-      "goal": 5.33,
-      "canProduce": 1878.08,
-      "remaining": 0,
-      "completedJobs": 5,
-      "goalJobs": 12,
-      "topOperator": "Tyler",
-      "topOperatorQuantity": 1107.4167
+      "current": 811.0,
+      "goal": 816.33,
+      "canProduce": 3431.4133,
+      "remaining": 5.330000000000041,
+      "completedJobs": 2,
+      "goalJobs": 9,
+      "topOperator": "Hayes",
+      "topOperatorQuantity": 811.0
     },
     {
       "id": "snaplock",
@@ -38,11 +38,11 @@
       "shortName": "BD",
       "unit": "PCS",
       "current": 119.0,
-      "goal": 386.0,
-      "canProduce": 633.0,
-      "remaining": 267.0,
-      "completedJobs": 12,
-      "goalJobs": 38,
+      "goal": 505.0,
+      "canProduce": 670.0,
+      "remaining": 386.0,
+      "completedJobs": 17,
+      "goalJobs": 43,
       "topOperator": "Justin A",
       "topOperatorQuantity": 119.0
     },
@@ -51,23 +51,23 @@
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 189.0,
-      "goal": 224.0,
-      "canProduce": 459.0,
-      "remaining": 35.0,
-      "completedJobs": 14,
-      "goalJobs": 36,
+      "current": 71.0,
+      "goal": 283.0,
+      "canProduce": 426.0,
+      "remaining": 212.0,
+      "completedJobs": 16,
+      "goalJobs": 35,
       "topOperator": "Isaiah Evans",
-      "topOperatorQuantity": 155.0
+      "topOperatorQuantity": 69.0
     }
   ],
   "summary": {
-    "current": 1461.4167,
-    "goal": 615.33,
-    "canProduce": 2970.08,
-    "remaining": 302.0,
-    "completedJobs": 31,
-    "goalJobs": 86,
-    "createdOrders": 8
+    "current": 1001.0,
+    "goal": 1604.33,
+    "canProduce": 4527.4133,
+    "remaining": 603.33,
+    "completedJobs": 35,
+    "goalJobs": 87,
+    "createdOrders": 11
   }
 }
