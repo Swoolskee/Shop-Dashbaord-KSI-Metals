@@ -6,7 +6,7 @@ Rules:
 - First successful run of a new day snapshots Goal Today.
 - Later same-day runs preserve Goal Today exactly.
 - Current, Can Produce, top operators, remaining, and Created Orders stay live.
-- Only aggregate station data is written to docs/dashboard-data.json.
+- Only aggregate station data and top performer first names are written to docs/dashboard-data.json.
 """
 
 from __future__ import annotations
@@ -249,6 +249,8 @@ def main():
             goal = float(previous_stations[sid]["goal"])
 
         top_name, top_qty = top_operator(operator_qty[sid])
+        # Keep the full name for internal ranking; publish only the first name.
+        top_first_name = top_name.strip().split(maxsplit=1)[0] if top_name.strip() else "-"
         station = {
             **meta,
             "current": cur,
@@ -257,7 +259,7 @@ def main():
             "remaining": max(goal - cur, 0),
             "completedJobs": len(completed_mos[sid]),
             "goalJobs": len(completed_mos[sid] | due_mos[sid]),
-            "topOperator": top_name,
+            "topOperator": top_first_name,
             "topOperatorQuantity": top_qty,
         }
         stations.append(station)
