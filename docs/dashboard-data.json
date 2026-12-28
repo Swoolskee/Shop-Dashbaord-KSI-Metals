@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-28",
   "businessDateLabel": "MONDAY, DECEMBER 28",
-  "generatedAt": "2026-12-28T20:43:16.168Z",
+  "generatedAt": "2026-12-28T21:43:22.245Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -11,7 +11,7 @@
       "unit": "LF",
       "current": 80.8333,
       "goal": 86.1633,
-      "canProduce": 86.16329999999999,
+      "canProduce": 343.4966,
       "remaining": 5.3300000000000125,
       "completedJobs": 1,
       "goalJobs": 8,
@@ -23,14 +23,14 @@
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 3869.4167,
+      "current": 3887.4167,
       "goal": 0,
       "canProduce": 3927.0834000000004,
       "remaining": 0,
-      "completedJobs": 1,
-      "goalJobs": 1,
+      "completedJobs": 2,
+      "goalJobs": 2,
       "topOperator": "Lee",
-      "topOperatorQuantity": 3869.4167
+      "topOperatorQuantity": 3887.4167
     },
     {
       "id": "bend",
@@ -39,10 +39,10 @@
       "unit": "PCS",
       "current": 107,
       "goal": 484,
-      "canProduce": 493,
+      "canProduce": 521,
       "remaining": 377,
       "completedJobs": 22,
-      "goalJobs": 44,
+      "goalJobs": 47,
       "topOperator": "Justin",
       "topOperatorQuantity": 107
     },
@@ -53,21 +53,21 @@
       "unit": "PCS",
       "current": 31,
       "goal": 234,
-      "canProduce": 243,
+      "canProduce": 271,
       "remaining": 203,
       "completedJobs": 7,
-      "goalJobs": 25,
+      "goalJobs": 26,
       "topOperator": "Isaiah",
       "topOperatorQuantity": 21
     }
   ],
   "summary": {
-    "current": 4088.25,
+    "current": 4106.25,
     "goal": 804.1633,
-    "canProduce": 4749.246700000001,
+    "canProduce": 5062.580000000001,
     "remaining": 585.33,
-    "completedJobs": 31,
-    "goalJobs": 78,
+    "completedJobs": 32,
+    "goalJobs": 83,
     "createdOrders": 5
   }
 }
