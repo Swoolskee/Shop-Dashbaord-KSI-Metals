@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-28",
   "businessDateLabel": "MONDAY, DECEMBER 28",
-  "generatedAt": "2026-12-28T21:43:22.245Z",
+  "generatedAt": "2026-12-28T22:45:08.940Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -11,7 +11,7 @@
       "unit": "LF",
       "current": 80.8333,
       "goal": 86.1633,
-      "canProduce": 343.4966,
+      "canProduce": 1303.5799,
       "remaining": 5.3300000000000125,
       "completedJobs": 1,
       "goalJobs": 8,
@@ -23,51 +23,51 @@
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 3887.4167,
+      "current": 3927.0834000000004,
       "goal": 0,
       "canProduce": 3927.0834000000004,
       "remaining": 0,
-      "completedJobs": 2,
-      "goalJobs": 2,
+      "completedJobs": 3,
+      "goalJobs": 3,
       "topOperator": "Lee",
-      "topOperatorQuantity": 3887.4167
+      "topOperatorQuantity": 3927.0834000000004
     },
     {
       "id": "bend",
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 107,
+      "current": 159,
       "goal": 484,
-      "canProduce": 521,
-      "remaining": 377,
-      "completedJobs": 22,
-      "goalJobs": 47,
+      "canProduce": 681,
+      "remaining": 325,
+      "completedJobs": 25,
+      "goalJobs": 50,
       "topOperator": "Justin",
-      "topOperatorQuantity": 107
+      "topOperatorQuantity": 159
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 31,
+      "current": 112,
       "goal": 234,
-      "canProduce": 271,
-      "remaining": 203,
-      "completedJobs": 7,
-      "goalJobs": 26,
-      "topOperator": "Isaiah",
-      "topOperatorQuantity": 21
+      "canProduce": 431,
+      "remaining": 122,
+      "completedJobs": 11,
+      "goalJobs": 30,
+      "topOperator": "Justin",
+      "topOperatorQuantity": 76
     }
   ],
   "summary": {
-    "current": 4106.25,
+    "current": 4278.9167,
     "goal": 804.1633,
-    "canProduce": 5062.580000000001,
-    "remaining": 585.33,
-    "completedJobs": 32,
-    "goalJobs": 83,
-    "createdOrders": 5
+    "canProduce": 6342.6633,
+    "remaining": 452.33000000000004,
+    "completedJobs": 40,
+    "goalJobs": 91,
+    "createdOrders": 8
   }
 }
