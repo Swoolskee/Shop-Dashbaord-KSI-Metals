@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-28",
   "businessDateLabel": "MONDAY, DECEMBER 28",
-  "generatedAt": "2026-12-28T14:43:33.451Z",
+  "generatedAt": "2026-12-28T15:45:52.183Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 0,
+      "current": 80.8333,
       "goal": 86.1633,
-      "canProduce": 86.1633,
-      "remaining": 86.1633,
-      "completedJobs": 0,
+      "canProduce": 86.16329999999999,
+      "remaining": 5.3300000000000125,
+      "completedJobs": 1,
       "goalJobs": 8,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "topOperator": "Hayes",
+      "topOperatorQuantity": 80.8333
     },
     {
       "id": "snaplock",
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 15,
+      "current": 31,
       "goal": 484,
-      "canProduce": 487,
-      "remaining": 469,
-      "completedJobs": 5,
-      "goalJobs": 45,
+      "canProduce": 493,
+      "remaining": 453,
+      "completedJobs": 10,
+      "goalJobs": 47,
       "topOperator": "Justin",
-      "topOperatorQuantity": 15
+      "topOperatorQuantity": 31
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 12,
+      "current": 31,
       "goal": 234,
-      "canProduce": 237,
-      "remaining": 222,
-      "completedJobs": 1,
-      "goalJobs": 23,
+      "canProduce": 243,
+      "remaining": 203,
+      "completedJobs": 7,
+      "goalJobs": 26,
       "topOperator": "Isaiah",
-      "topOperatorQuantity": 12
+      "topOperatorQuantity": 21
     }
   ],
   "summary": {
-    "current": 27,
+    "current": 142.8333,
     "goal": 804.1633,
-    "canProduce": 4697.58,
-    "remaining": 777.1633,
-    "completedJobs": 6,
-    "goalJobs": 76,
+    "canProduce": 4709.58,
+    "remaining": 661.33,
+    "completedJobs": 18,
+    "goalJobs": 81,
     "createdOrders": 0
   }
 }
