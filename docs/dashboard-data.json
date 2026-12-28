@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-28",
   "businessDateLabel": "MONDAY, DECEMBER 28",
-  "generatedAt": "2026-12-28T18:44:31.579Z",
+  "generatedAt": "2026-12-28T19:44:13.934Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -23,28 +23,28 @@
       "name": "Snaplock",
       "shortName": "SN",
       "unit": "LF",
-      "current": 0,
+      "current": 3869.4167,
       "goal": 0,
-      "canProduce": 3887.4167,
+      "canProduce": 3927.0834000000004,
       "remaining": 0,
-      "completedJobs": 0,
-      "goalJobs": 0,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "completedJobs": 1,
+      "goalJobs": 1,
+      "topOperator": "Lee",
+      "topOperatorQuantity": 3869.4167
     },
     {
       "id": "bend",
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 87,
+      "current": 92,
       "goal": 484,
       "canProduce": 493,
-      "remaining": 397,
-      "completedJobs": 17,
+      "remaining": 392,
+      "completedJobs": 20,
       "goalJobs": 43,
       "topOperator": "Justin",
-      "topOperatorQuantity": 87
+      "topOperatorQuantity": 92
     },
     {
       "id": "pull-shear",
@@ -62,12 +62,12 @@
     }
   ],
   "summary": {
-    "current": 198.8333,
+    "current": 4073.25,
     "goal": 804.1633,
-    "canProduce": 4709.58,
-    "remaining": 605.33,
-    "completedJobs": 25,
-    "goalJobs": 76,
-    "createdOrders": 2
+    "canProduce": 4749.246700000001,
+    "remaining": 600.33,
+    "completedJobs": 29,
+    "goalJobs": 77,
+    "createdOrders": 5
   }
 }
