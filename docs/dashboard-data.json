@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-29",
   "businessDateLabel": "TUESDAY, DECEMBER 29",
-  "generatedAt": "2026-12-29T18:41:25.539Z",
+  "generatedAt": "2026-12-29T19:44:13.280Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,12 +9,12 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 1217.4166,
+      "current": 1268.4166,
       "goal": 5.33,
-      "canProduce": 1864.4133000000002,
+      "canProduce": 1915.4133000000002,
       "remaining": 0,
-      "completedJobs": 4,
-      "goalJobs": 11,
+      "completedJobs": 5,
+      "goalJobs": 12,
       "topOperator": "John",
       "topOperatorQuantity": 1217.4166
     },
@@ -37,14 +37,14 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 92,
+      "current": 132,
       "goal": 386,
       "canProduce": 1319,
-      "remaining": 294,
-      "completedJobs": 13,
-      "goalJobs": 39,
+      "remaining": 254,
+      "completedJobs": 14,
+      "goalJobs": 40,
       "topOperator": "Justin",
-      "topOperatorQuantity": 92
+      "topOperatorQuantity": 132
     },
     {
       "id": "pull-shear",
@@ -62,12 +62,12 @@
     }
   ],
   "summary": {
-    "current": 1372.4166,
+    "current": 1463.4166,
     "goal": 647.3299999999999,
-    "canProduce": 8607.4966,
-    "remaining": 487,
-    "completedJobs": 29,
-    "goalJobs": 81,
-    "createdOrders": 3
+    "canProduce": 8658.4966,
+    "remaining": 447,
+    "completedJobs": 31,
+    "goalJobs": 83,
+    "createdOrders": 4
   }
 }
