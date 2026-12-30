@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-30",
   "businessDateLabel": "WEDNESDAY, DECEMBER 30",
-  "generatedAt": "2026-12-30T14:44:11.843Z",
+  "generatedAt": "2026-12-30T15:46:20.819Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -11,7 +11,7 @@
       "unit": "LF",
       "current": 0,
       "goal": 5.33,
-      "canProduce": 969.9967,
+      "canProduce": 1194.9967,
       "remaining": 5.33,
       "completedJobs": 0,
       "goalJobs": 7,
@@ -25,7 +25,7 @@
       "unit": "LF",
       "current": 0,
       "goal": 0,
-      "canProduce": 5568.0833,
+      "canProduce": 5616,
       "remaining": 0,
       "completedJobs": 0,
       "goalJobs": 0,
@@ -37,37 +37,37 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 0,
+      "current": 17,
       "goal": 386,
-      "canProduce": 1180,
-      "remaining": 386,
-      "completedJobs": 0,
-      "goalJobs": 26,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "canProduce": 1203,
+      "remaining": 369,
+      "completedJobs": 2,
+      "goalJobs": 28,
+      "topOperator": "Justin",
+      "topOperatorQuantity": 17
     },
     {
       "id": "pull-shear",
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 0,
+      "current": 17,
       "goal": 212,
-      "canProduce": 1096,
-      "remaining": 212,
-      "completedJobs": 0,
-      "goalJobs": 19,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "canProduce": 1119,
+      "remaining": 195,
+      "completedJobs": 2,
+      "goalJobs": 21,
+      "topOperator": "Justin",
+      "topOperatorQuantity": 17
     }
   ],
   "summary": {
-    "current": 0,
+    "current": 34,
     "goal": 603.3299999999999,
-    "canProduce": 8814.08,
-    "remaining": 603.3299999999999,
-    "completedJobs": 0,
-    "goalJobs": 52,
-    "createdOrders": 0
+    "canProduce": 9132.9967,
+    "remaining": 569.3299999999999,
+    "completedJobs": 4,
+    "goalJobs": 56,
+    "createdOrders": 2
   }
 }
