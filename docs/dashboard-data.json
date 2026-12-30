@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-30",
   "businessDateLabel": "WEDNESDAY, DECEMBER 30",
-  "generatedAt": "2026-12-30T18:42:37.654Z",
+  "generatedAt": "2026-12-30T19:40:59.831Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -39,7 +39,7 @@
       "unit": "PCS",
       "current": 67,
       "goal": 386,
-      "canProduce": 1248,
+      "canProduce": 1263,
       "remaining": 319,
       "completedJobs": 3,
       "goalJobs": 29,
@@ -51,23 +51,23 @@
       "name": "Pull Pallets / Shear",
       "shortName": "PS",
       "unit": "PCS",
-      "current": 690,
+      "current": 717,
       "goal": 212,
-      "canProduce": 1164,
+      "canProduce": 1179,
       "remaining": 0,
-      "completedJobs": 15,
-      "goalJobs": 34,
+      "completedJobs": 19,
+      "goalJobs": 38,
       "topOperator": "Isaiah",
-      "topOperatorQuantity": 673
+      "topOperatorQuantity": 700
     }
   ],
   "summary": {
-    "current": 757,
+    "current": 784,
     "goal": 603.3299999999999,
-    "canProduce": 9222.9967,
+    "canProduce": 9252.9967,
     "remaining": 324.33,
-    "completedJobs": 18,
-    "goalJobs": 70,
-    "createdOrders": 5
+    "completedJobs": 22,
+    "goalJobs": 74,
+    "createdOrders": 8
   }
 }
