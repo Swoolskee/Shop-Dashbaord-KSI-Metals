@@ -1,7 +1,7 @@
 {
   "businessDate": "2026-12-31",
   "businessDateLabel": "THURSDAY, DECEMBER 31",
-  "generatedAt": "2026-12-31T14:45:17.150Z",
+  "generatedAt": "2026-12-31T15:45:12.083Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -9,14 +9,14 @@
       "name": "Hayes",
       "shortName": "HY",
       "unit": "LF",
-      "current": 641.6667,
+      "current": 964.6667,
       "goal": 646.9967,
       "canProduce": 1623.4967000000001,
-      "remaining": 5.330000000000041,
-      "completedJobs": 1,
-      "goalJobs": 8,
+      "remaining": 0,
+      "completedJobs": 2,
+      "goalJobs": 9,
       "topOperator": "Hayes",
-      "topOperatorQuantity": 641.6667
+      "topOperatorQuantity": 964.6667
     },
     {
       "id": "snaplock",
@@ -37,14 +37,14 @@
       "name": "Bend",
       "shortName": "BD",
       "unit": "PCS",
-      "current": 0,
+      "current": 150,
       "goal": 469,
       "canProduce": 864,
-      "remaining": 469,
-      "completedJobs": 0,
-      "goalJobs": 35,
-      "topOperator": "-",
-      "topOperatorQuantity": 0
+      "remaining": 319,
+      "completedJobs": 1,
+      "goalJobs": 36,
+      "topOperator": "Justin",
+      "topOperatorQuantity": 150
     },
     {
       "id": "pull-shear",
@@ -62,12 +62,12 @@
     }
   ],
   "summary": {
-    "current": 641.6667,
+    "current": 1114.6667,
     "goal": 1377.9967000000001,
     "canProduce": 4275.4134,
-    "remaining": 736.33,
-    "completedJobs": 1,
-    "goalJobs": 64,
-    "createdOrders": 0
+    "remaining": 581,
+    "completedJobs": 3,
+    "goalJobs": 66,
+    "createdOrders": 2
   }
 }
