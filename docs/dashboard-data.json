@@ -1,7 +1,7 @@
 {
   "businessDate": "2027-01-01",
   "businessDateLabel": "FRIDAY, JANUARY 1",
-  "generatedAt": "2027-01-01T16:47:28.421Z",
+  "generatedAt": "2027-01-01T17:47:24.649Z",
   "timeZone": "America/Phoenix",
   "stations": [
     {
@@ -68,6 +68,6 @@
     "remaining": 1996.33,
     "completedJobs": 0,
     "goalJobs": 64,
-    "createdOrders": 0
+    "createdOrders": 1
   }
 }
